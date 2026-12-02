@@ -49,7 +49,7 @@ Welcome to my daily progress repository for the **2-Month Full Stack Developer I
 
 ### Week 5: Python + FastAPI + GraphQL Backend Basics
 - [x] **Day 21:** Python revision: variables, lists, dicts, loops, functions (Calculator & games)
-- [ ] **Day 22:** Python OOP, classes, objects, inheritance, virtual environment (Employee management)
+- [x] **Day 22:** Python OOP, classes, objects, inheritance, virtual environment (Employee management)
 - [ ] **Day 23:** FastAPI introduction, Uvicorn, docs, GET, POST, JSON response (Product APIs)
 - [ ] **Day 24:** REST CRUD: GET, POST, PUT, DELETE, path/query params (Task CRUD in-memory)
 - [ ] **Day 25:** GraphQL backend introduction: schema, types, query, mutation, resolver (Task GraphQL API)
